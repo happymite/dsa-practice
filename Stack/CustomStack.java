@@ -217,7 +217,7 @@ public class CustomStack {
         TIME COMPLEXITY: O(1)
     */
 
-    private boolean isFull() {
+    protected boolean isFull() {
         return ptr == data.length - 1;
     }
 
@@ -233,7 +233,7 @@ public class CustomStack {
         TIME COMPLEXITY: O(1)
     */
 
-    private boolean isEmpty() {
+    protected boolean isEmpty() {
         return ptr == -1;
     }
 
