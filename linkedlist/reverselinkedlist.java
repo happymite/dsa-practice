@@ -32,8 +32,6 @@ public class reverselinkedlist {
         // prev points to the new head
         return prev;
     }
-
-    // Display linked list
     static void printList(ListNode head) {
         ListNode temp = head;
 

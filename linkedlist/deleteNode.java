@@ -34,7 +34,6 @@ public class deleteNode {
         // This removes temp from the linked list
         prev.next = temp.next;
     }
-
     public static void main(String[] args) {
 
         // Creating linked list: 10 -> 20 -> 30 -> 40 -> null

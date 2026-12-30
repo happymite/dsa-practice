@@ -76,3 +76,27 @@ public class removenodefromend {
         printList(head); // Output: 1 -> 2 -> 3 -> 5
     }
 }
+
+
+/*
+1 → 2 → 3 → 4 → 5, n = 2
+Length = 5
+Position = 5 - 2 + 1 = 4
+
+p stops at node 3 (position 3).
+p.next points to node 4.
+
+p.next = p.next.next;
+
+3.next = 5
+
+Output: 1 → 2 → 3 → 5/*
+
+Complexity:
+- Time: O(n) — one traversal for length and one for deletion.
+- Auxiliary space: O(1) — no extra data structure.
+Key concepts:
+- Length-based linked-list traversal.
+- Converting position from end to position from start.
+- Deleting a node through pointer manipulation.
+- Handling head deletion separately.*/
